@@ -1,0 +1,26 @@
+======================================================================
+ENGINEERING DATA SYSTEMS PIPELINE - ANALYSIS REPORT
+Topic: AIM-01 - Tool Wear Degradation Analysis
+======================================================================
+
+--- DATA PIPELINE SUMMARY ---
+Filter Applied: Product Type = 'M' (Medium quality)
+Initial Records: 2997
+Final Records: 2997
+Missing Values Found: 0
+Duplicates Removed: 0
+
+--- KEY STATISTICAL FINDINGS ---
+Tool Wear Mean: 107.27 minutes
+Tool Wear Std Dev: 63.04 minutes
+Tool Wear Range: [0.0, 253.0]
+
+--- FAILURE ANALYSIS ---
+Failed Machines - Avg Tool Wear: 129.29 min
+Non-Failed Machines - Avg Tool Wear: 106.65 min
+Difference: +22.64 min
+Statistically Significant: Yes
+
+======================================================================
+END OF REPORT
+======================================================================
